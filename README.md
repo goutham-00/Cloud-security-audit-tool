@@ -1,4 +1,4 @@
-🛡️ Cloud Security Audit Tool
+# 🛡️ Cloud Security Audit Tool
 
 A lightweight Python-based security auditing tool that performs reconnaissance and basic vulnerability checks on websites and cloud-hosted services.
 
@@ -11,7 +11,7 @@ Built to automate initial security assessments for websites, APIs, and cloud ser
 
 ---
 
-📋 Overview
+## 📋 Overview
 
 Manual security checks are slow and repetitive. This tool automates the first phase of a security audit:
 
@@ -25,7 +25,7 @@ It is designed for developers, system administrators, and security analysts to q
 
 ---
 
-✨ Features
+## ✨ Features
 
 | Feature | Description |
 | :--- | :--- |
@@ -37,7 +37,7 @@ It is designed for developers, system administrators, and security analysts to q
 
 ---
 
-🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 * **Language:** Python 3.10+
 * **Core Modules:** `socket`, `ssl`, `sys`
@@ -46,16 +46,24 @@ It is designed for developers, system administrators, and security analysts to q
 
 ---
 
-🚀 Installation
+## 🚀 Installation
 
-```bash
+~~~bash
 git clone https://github.com/goutham-00/Cloud-security-audit-tool.git
 cd Cloud-security-audit-tool
+~~~
+
 No external packages required. Works with Python standard library.
 
-💻 Usage
+## 💻 Usage
+
+~~~bash
 python3 audit.py
-*Example:*
+~~~
+
+**Example:**
+
+~~~text
 Enter website: google.com
 
 [+] Scanning: google.com
@@ -67,43 +75,49 @@ Enter website: google.com
 [+] Port 22  : CLOSED
 [+] Port 3306: CLOSED
 [+] Audit Completed
-How to Interpret Results
+~~~
 
-- *Port 21 (FTP) OPEN:* High Risk - Credentials transmitted in plaintext.
-- *Port 22 (SSH) OPEN:* Review - Ensure key-based auth and firewall rules.
-- *Port 3306 (MySQL) OPEN:* Critical - Database should never be public.
-- *Port 80 OPEN / 443 CLOSED:* Warning - Traffic is not encrypted.
+### How to Interpret Results
+
+* **Port 21 (FTP) OPEN:** High Risk - Credentials transmitted in plaintext.
+* **Port 22 (SSH) OPEN:** Review - Ensure key-based auth and firewall rules.
+* **Port 3306 (MySQL) OPEN:** Critical - Database should never be public.
+* **Port 80 OPEN / 443 CLOSED:** Warning - Traffic is not encrypted.
 
 ---
 
-📁 Project Structure
+## 📁 Project Structure
+
+~~~text
 Cloud-security-audit-tool/
 ├── audit.py          # Main auditing engine
 ├── README.md         # Project documentation
 ├── LICENSE           # MIT License
 └── .gitignore
----
-
-🗺️ Roadmap
-
-- [ ] Add SSL Certificate Expiry Date Check
-- [ ] Add HTTP Security Headers Analysis (CSP, HSTS, X-Frame-Options)
-- [ ] Add Subdomain Enumeration
-- [ ] Export Report to JSON / PDF
-- [ ] Add Full Port Range Scan (1-1024)
+~~~
 
 ---
 
-🤝 Contributing
+## 🗺️ Roadmap
+
+* [ ] Add SSL Certificate Expiry Date Check
+* [ ] Add HTTP Security Headers Analysis (CSP, HSTS, X-Frame-Options)
+* [ ] Add Subdomain Enumeration
+* [ ] Export Report to JSON / PDF
+* [ ] Add Full Port Range Scan (1-1024)
+
+---
+
+## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to fork the repo and submit a pull request.
 
-📄 License
+## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-*Goutham*
+**Goutham**
 Cloud Security | Python | Networking
 GitHub: https://github.com/goutham-00
